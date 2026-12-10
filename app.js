@@ -28,10 +28,6 @@ app.get("/cards", async (req, res) => {
   });
 });
 
-app.get("/input", (req, res) => {
-  return res.render("input");
-});
-
 app.get("/users", async (req, res) => {
   const connection = await createConnection();
   const userData = await connection.query("SELECT * FROM user");
